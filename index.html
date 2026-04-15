@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AquaMagic | Premium Beverage</title>
+    <meta name="description" content="Descubre AquaMagic, la bebida premium sabor Limón y Jengibre que revolucionará tus sentidos.">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@200;300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="loader-content">
+            <h1 class="loader-title">AquaMagic</h1>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <p id="loading-text">Cargando experiencia...</p>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-brand">AquaMagic</div>
+        <ul class="nav-links">
+            <li><a href="#producto">Producto</a></li>
+            <li><a href="#ingredientes">Ingredientes</a></li>
+            <li><a href="#nutricion">Nutrición</a></li>
+            <li><a href="#reviews">Reseñas</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+        <button class="nav-cta">Comprar</button>
+    </nav>
+
+    <!-- Hero Section (Scroll Animation) -->
+    <section class="hero-container" id="hero">
+        <div class="sticky-wrapper">
+            <!-- Canvas for Image Sequence -->
+            <canvas id="hero-canvas"></canvas>
+            
+            <!-- Overlay Content -->
+            <div class="hero-content">
+                <div class="hero-text-left">
+                    <h1 class="hero-title">AquaMagic</h1>
+                    <p class="hero-subtitle">Bebida</p>
+                </div>
+                <div class="hero-text-right">
+                    <p class="hero-desc">Descubre la vibrante fusión de Limones y Jengibre. Una experiencia refrescante y sofisticada.</p>
+                    <div class="hero-ctas">
+                        <button class="btn btn-outline">Descubrir</button>
+                        <button class="btn btn-solid">Comprar Ahora</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Section -->
+    <section class="section" id="producto">
+        <div class="container section-producto">
+            <div class="fade-in">
+                <h2 class="section-title">El Arte de la Perfección</h2>
+                <p class="section-text">AquaMagic no es solo una bebida, es una declaración de intenciones. Creada para paladares exigentes, cada lata es una obra maestra de frescura y equilibrio. Diseño minimalista, sabor extraordinario.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ingredients Section -->
+    <section class="section" id="ingredientes">
+        <div class="container">
+            <h2 class="section-title text-center fade-in">Nuestra Esencia</h2>
+            <div class="ingredients-grid">
+                <div class="ingredient-card fade-in">
+                    <h3>Limones Sicilianos</h3>
+                    <p>Seleccionados a mano en su punto óptimo de madurez para garantizar una frescura inigualable y un toque cítrico vibrante.</p>
+                </div>
+                <div class="ingredient-card fade-in">
+                    <h3>Jengibre Orgánico</h3>
+                    <p>Una pincelada especiada que despierta los sentidos, aportando calidez y complejidad a cada sorbo.</p>
+                </div>
+                <div class="ingredient-card fade-in">
+                    <h3>Agua Manantial</h3>
+                    <p>Pura y cristalina, es la base de nuestra receta, ofreciendo la ligereza perfecta para resaltar los sabores.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nutrition Section -->
+    <section class="section outline-section" id="nutricion">
+        <div class="container">
+            <div class="nutrition-content fade-in">
+                <h2 class="section-title">Transparencia Total</h2>
+                <div class="nutrition-stats">
+                    <div class="stat">
+                        <span class="stat-number">15</span>
+                        <span class="stat-label">Calorías</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">0g</span>
+                        <span class="stat-label">Azúcar Añadida</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat-number">100%</span>
+                        <span class="stat-label">Natural</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="section" id="reviews">
+        <div class="container">
+            <h2 class="section-title text-center fade-in">Lo que dicen</h2>
+            <div class="reviews-grid">
+                <div class="review-card fade-in">
+                    <p class="review-quote">"Simplemente revolucionaria. La combinación de jengibre y limón es perfecta para un tarde de enfoque absoluto."</p>
+                    <p class="review-author">— Revista GQ</p>
+                </div>
+                <div class="review-card fade-in">
+                    <p class="review-quote">"El diseño de la lata es espectacular, pero lo que hay dentro es aún mejor. Refrescante y sofisticada."</p>
+                    <p class="review-author">— Vogue Men</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section" id="faq">
+        <div class="container faq-container">
+            <h2 class="section-title fade-in">Preguntas Frecuentes</h2>
+            <div class="faq-item fade-in">
+                <div class="faq-question">
+                    <h3>¿AquaMagic contiene cafeína?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>No, AquaMagic es una bebida libre de cafeína. Su efecto revitalizante proviene de la potencia natural del jengibre y los cítricos frescos.</p>
+                </div>
+            </div>
+            <div class="faq-item fade-in">
+                <div class="faq-question">
+                    <h3>¿De dónde provienen sus ingredientes?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Obtenemos nuestros limones de granjas sostenibles en el sur de Europa y nuestro jengibre orgánico de pequeños productores certificados en Asia.</p>
+                </div>
+            </div>
+            <div class="faq-item fade-in">
+                <div class="faq-question">
+                    <h3>¿Es apta para dietas Keto o veganas?</h3>
+                    <span class="faq-toggle">+</span>
+                </div>
+                <div class="faq-answer">
+                    <p>Absolutamente. AquaMagic es 100% vegana, sin gluten y, al tener cero azúcares añadidos, es perfecta para acompañar un estilo de vida Keto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <footer id="contacto" class="section footer-section">
+        <div class="container footer-content">
+            <div class="footer-left fade-in">
+                <h2 class="footer-brand">AquaMagic</h2>
+                <p>Mantente al día con lo último de nuestra marca.</p>
+                <form class="subscribe-form" onsubmit="event.preventDefault();">
+                    <input type="email" placeholder="Introduce tu email" required>
+                    <button type="submit" class="btn btn-solid">Suscribirse</button>
+                </form>
+            </div>
+            <div class="footer-right fade-in">
+                <div class="footer-links">
+                    <h4>Empresa</h4>
+                    <a href="#">Sobre nosotros</a>
+                    <a href="#">Puntos de venta</a>
+                    <a href="#">Prensa</a>
+                </div>
+                <div class="footer-links">
+                    <h4>Soporte</h4>
+                    <a href="#">Envíos</a>
+                    <a href="#">Devoluciones</a>
+                    <a href="#">Términos y condiciones</a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 AquaMagic. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
